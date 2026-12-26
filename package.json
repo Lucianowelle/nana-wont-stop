@@ -1,0 +1,1 @@
+{ "name": "nana-wont-stop", "version": "1.0.0", "description": "An agent on a Fly.io Sprite that knits your GitHub history into one endless, awful sweater.", "type": "module", "private": true, "license": "MIT", "engines": { "node": ">=20" }, "scripts": { "start": "node server.mjs", "test": "node --test" } }
